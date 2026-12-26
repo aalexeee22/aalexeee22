@@ -10,7 +10,7 @@
 
 - 🐭 Small, fast and hard to catch (especially by bugs)
 <!-- PROJECT:START -->
-- 🔭 Currently working on: **[fancy_secret_santa](https://github.com/aalexeee22/fancy_secret_santa)**
+- 🔭 Currently working on: **[convert_all](https://github.com/aalexeee22/convert_all)** — This is an app that converts many types to many types.
 <!-- PROJECT:END -->
 
 <p align="center">
