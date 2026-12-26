@@ -30,7 +30,6 @@
 ### 📊 Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aalexeee22&layout=compact&hide_border=true&bg_color=fff4d6&title_color=b5651d&text_color=5a3a1a" alt="Most used languages"/>
   <img height="165" src="https://streak-stats.demolab.com?user=aalexeee22&hide_border=true&background=fff4d6&ring=e8a317&fire=b5651d&currStreakLabel=b5651d&sideLabels=7a3e12&currStreakNum=5a3a1a&sideNums=5a3a1a&dates=a8652e&stroke=f0cf96" alt="Streak"/>
 </p>
 
